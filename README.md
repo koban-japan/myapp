@@ -7,7 +7,8 @@
 temma のWebアプリ開発用リポジトリ。**ブラウザで動くアプリ**を作る。ビルド不要の素のHTML/CSS/JavaScriptで始める構成。
 
 - 置き場：`C:\Users\81805\studio\myapp`（studio ＝ 制作物の工房）
-- GitHub：`koban-japan/myapp`（private）
+- GitHub：`koban-japan/myapp`（**public**）
+- **公開URL：https://koban-japan.github.io/myapp/** ← スマホでここを開けば動いている画面が見える
 - 目標：**出先でスマホから開発を進められる状態にする**
 - 関連する記録・意思決定は Obsidian Vault 側に置く（コードはここ、考えたことは Vault）
 
@@ -37,10 +38,13 @@ py -m http.server 8000
 
 > ⚠️ このPCでは **`python` ではなく `py`** を使う。`python` は Microsoft Store のダミー（実行しても何も起きない）が先に反応してしまうため。実体は Python 3.12.4。
 
+## 公開の仕組み
+
+`main` ブランチに push すると、GitHub Pages が自動で https://koban-japan.github.io/myapp/ を更新する。**デプロイ作業は不要**。反映には数十秒かかる。
+
 ## 決まっていないこと
 
 - [ ] 何を作るか（アプリの中身）
-- [ ] 公開して GitHub Pages でスマホから見られるようにするか
 
 ## 名前を変えるとき
 
@@ -52,5 +56,6 @@ gh repo rename 新しい名前
 
 ## ルール
 
-- **APIキー・パスワードは絶対にコミットしない。** `.env` に書けば `.gitignore` が除外する。一度コミットすると履歴に永久に残る。
+- ⚠️ **このリポジトリは公開されている。** コードは誰でも読める。**APIキー・パスワード・個人情報を書かない。** `.env` に書けば `.gitignore` が除外する。一度コミットすると履歴に永久に残る。
+- **コミットのメールアドレスは GitHub の noreply（`111101640+koban-japan@users.noreply.github.com`）を使う。** 実アドレスが公開履歴に残らないようにするため。このリポジトリには設定済み。**新しいリポジトリを作るときも同じ設定を入れる。**
 - 区切りのいいところで `git commit` する（＝戻れる地点を作る）。
