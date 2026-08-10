@@ -1,0 +1,48 @@
+# === 秘密の情報（絶対にGitHubへ上げない） ===
+# APIキー・パスワードはここに書く。一度commitすると履歴に永久に残るので要注意。
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.json
+credentials.json
+
+# === 依存パッケージ（容量が巨大／再取得できるので上げない） ===
+node_modules/
+.pnpm-store/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# === ビルド成果物（生成物なので上げない） ===
+dist/
+build/
+out/
+.next/
+target/
+*.exe
+*.dll
+
+# === キャッシュ・ログ ===
+.cache/
+*.log
+npm-debug.log*
+yarn-error.log*
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# === エディタ・OS が作るゴミ ===
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.swp
+
+# === Windows ===
+# エクスプローラが自動生成する隠しファイル
+[Dd]esktop.ini
+$RECYCLE.BIN/
