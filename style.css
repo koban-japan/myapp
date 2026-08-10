@@ -7,6 +7,9 @@
   --muted: #9a9aae;
   --accent: #7c6cf0;
   --border: #2e2e3e;
+  --button-bg: #ffffff;
+  --button-bg-hover: #dcdce8;
+  --button-text: #12121a;
 }
 
 /* ブラウザ標準の余白を消して、サイズ計算を分かりやすくする */
@@ -60,8 +63,8 @@ h1 {
 }
 
 button {
-  background: var(--accent);
-  color: #fff;
+  background: var(--button-bg);
+  color: var(--button-text);
   border: none;
   border-radius: 0.5rem;
   /* スマホの指でも押しやすい大きさを確保する */
@@ -72,7 +75,8 @@ button {
 }
 
 button:hover {
-  filter: brightness(1.1);
+  /* 白は brightness を上げても変化しないため、色そのものを差し替える */
+  background: var(--button-bg-hover);
 }
 
 button:active {
