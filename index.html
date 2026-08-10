@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <!-- スマホで見たときに文字が極小にならないための設定。Webアプリでは必須 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>myapp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>myapp</h1>
+    <p class="lead">Webアプリの土台。ここから中身を作っていきます。</p>
+
+    <section class="card">
+      <h2>動作確認</h2>
+      <p>下のボタンが反応すれば、HTML・CSS・JavaScript の3つが正しくつながっています。</p>
+      <button id="countButton" type="button">押した回数: <span id="count">0</span></button>
+    </section>
+
+    <footer>
+      <p>studio/myapp — <a href="https://github.com/koban-japan/myapp">GitHub</a></p>
+    </footer>
+  </main>
+
+  <!-- JavaScriptは最後に読み込む（HTMLが先に組み立て終わっている必要があるため） -->
+  <script src="app.js"></script>
+</body>
+</html>
