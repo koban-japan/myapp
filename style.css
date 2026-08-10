@@ -1,0 +1,90 @@
+/* ===== 見た目の設定 =====
+   色は1か所（:root）にまとめておくと、あとから全体を一括で変えられる */
+:root {
+  --bg: #12121a;
+  --panel: #1c1c27;
+  --text: #e8e8f0;
+  --muted: #9a9aae;
+  --accent: #7c6cf0;
+  --border: #2e2e3e;
+}
+
+/* ブラウザ標準の余白を消して、サイズ計算を分かりやすくする */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  line-height: 1.7;
+  padding: 1.5rem 1rem;
+}
+
+/* max-width で読みやすい幅に制限し、margin: auto で中央に置く。
+   スマホでは画面幅いっぱいになるので、これだけでスマホ対応になる */
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.75rem;
+  letter-spacing: 0.02em;
+}
+
+.lead {
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  /* スマホの指でも押しやすい大きさを確保する */
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.1);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+footer {
+  margin-top: 2.5rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+footer a {
+  color: var(--accent);
+}
